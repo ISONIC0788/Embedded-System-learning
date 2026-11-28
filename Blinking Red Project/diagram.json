@@ -1,0 +1,75 @@
+{
+  "version": 1,
+  "author": "Anonymous maker",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-breadboard-half", "id": "bb1", "top": 73.8, "left": -83.6, "attrs": {} },
+    {
+      "type": "wokwi-arduino-uno",
+      "id": "uno",
+      "top": 73.8,
+      "left": 289.4,
+      "rotate": 90,
+      "attrs": {}
+    },
+    { "type": "wokwi-led", "id": "led1", "top": 92.4, "left": -73, "attrs": { "color": "red" } },
+    {
+      "type": "wokwi-led",
+      "id": "led2",
+      "top": 92.4,
+      "left": 13.4,
+      "attrs": { "color": "yellow" }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led3",
+      "top": 92.4,
+      "left": 99.8,
+      "attrs": { "color": "limegreen" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r1",
+      "top": 138.35,
+      "left": -48,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r2",
+      "top": 138.35,
+      "left": 38.4,
+      "attrs": { "value": "1000" }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r3",
+      "top": 138.35,
+      "left": 124.8,
+      "attrs": { "value": "1000" }
+    }
+  ],
+  "connections": [
+    [ "uno:5V", "bb1:bp.25", "red", [ "h-67.1", "v3.8" ] ],
+    [ "uno:GND.2", "bb1:bn.25", "black", [ "h-47.9", "v51.9" ] ],
+    [ "led3:A", "bb1:20t.b", "", [ "$bb" ] ],
+    [ "led3:C", "bb1:19t.b", "", [ "$bb" ] ],
+    [ "led1:A", "bb1:2t.b", "", [ "$bb" ] ],
+    [ "led1:C", "bb1:1t.b", "", [ "$bb" ] ],
+    [ "r1:1", "bb1:2t.c", "", [ "$bb" ] ],
+    [ "r1:2", "bb1:8t.c", "", [ "$bb" ] ],
+    [ "r2:1", "bb1:11t.c", "", [ "$bb" ] ],
+    [ "r2:2", "bb1:17t.c", "", [ "$bb" ] ],
+    [ "led2:A", "bb1:11t.b", "", [ "$bb" ] ],
+    [ "led2:C", "bb1:10t.b", "", [ "$bb" ] ],
+    [ "bb1:10t.c", "bb1:bn.22", "black", [ "v38.4", "h134.4" ] ],
+    [ "bb1:1t.c", "bb1:bn.20", "black", [ "v105.6", "h220.8" ] ],
+    [ "r3:1", "bb1:20t.c", "", [ "$bb" ] ],
+    [ "r3:2", "bb1:26t.c", "", [ "$bb" ] ],
+    [ "bb1:26t.b", "uno:13", "green", [ "v-134.4", "h384", "v153.6" ] ],
+    [ "bb1:17t.b", "uno:12", "gold", [ "v-182.4", "h499.2", "v220.8", "h-76.8" ] ],
+    [ "bb1:8t.b", "uno:11", "red", [ "v-211.2", "h614.4", "v259.2" ] ],
+    [ "bb1:19t.c", "bb1:bn.23", "black", [ "v28.8", "h86.4" ] ]
+  ],
+  "dependencies": {}
+}
